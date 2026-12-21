@@ -6,8 +6,8 @@ This repository contains coding problems used for the screening process in PFN (
 
 English and Japanese statements are available. The overview of the problems is as follows.
 
-## 2021-2025
-The problems in 2021-2025 consist of "coding task" and "thematic task".
+## 2021-2026
+The problems in 2021-2026 consist of "coding task" and "thematic task".
 
 ## 2020
 The problem in 2020 consists of "coding task" and "survey task".
@@ -56,23 +56,10 @@ If you got interested in PFN, we are looking forward to receiving your applicati
 
 We are also hiring full-time employees. Please refer to the job page below.
 
-* [English job page](https://www.preferred.jp/en/careers/)
-* [Japanese job page](https://www.preferred.jp/ja/careers/)
+* [English](https://www.preferred.jp/en/careers/)
+* [Japanese](https://www.preferred.jp/ja/careers/)
 
 ### Reference for PFN internship
 
-- 2025 Summer Internship Program
- ([English](https://preferred.jp/en/news/internship2025) /
- [Japanese](https://preferred.jp/ja/news/internship2025))
-- 2024 Summer Internship Program
- ([English](https://preferred.jp/en/news/internship2024/) /
- [Japanese](https://preferred.jp/ja/news/internship2024/))
-- 2023 Summer Internship Program
- ([English](https://preferred.jp/en/news/internship2023/) /
- [Japanese](https://preferred.jp/ja/news/internship2023/))
-- 2022 Summer Internship Program
- ([English](https://preferred.jp/en/news/internship2022/) /
- [Japanese](https://preferred.jp/ja/news/internship2022/))
-- 2021 Summer Internship Program
- ([English](https://preferred.jp/en/news/internship2021/) /
- [Japanese](https://preferred.jp/ja/news/internship2021/))
+* [English](https://www.preferred.jp/en/careers/internship)
+* [Japanese](https://www.preferred.jp/ja/careers/internship)
